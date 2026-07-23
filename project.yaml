@@ -1,0 +1,12 @@
+project:
+  id: knowledge-builder
+
+builder:
+  validate: true
+  semantic: true
+  reasoning: true
+
+export:
+  json: true
+  yaml: true
+  mongodb: true
